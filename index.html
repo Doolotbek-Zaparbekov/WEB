@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TechStore — магазин техники</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+ 
+    <header class="header">
+        <div class="container header__inner">
+            <div class="logo">TechStore</div>
+ 
+            <button class="login">Войти</button>
+ 
+            <input id="menu-toggle" class="menu-toggle" type="checkbox">
+            <label for="menu-toggle" class="burger" aria-label="Меню">☰</label>
+ 
+            <nav class="menu">
+                <a href="#home">Главная</a>
+                <a href="#categories">Категории</a>
+                <a href="#products">Товары</a>
+                <a href="about.html">Обо мне</a>
+                <a href="#contacts">Контакты</a>
+            </nav>
+        </div>
+    </header>
+ 
+    <section class="hero" id="home">
+        <h1>Мир современной техники</h1>
+        <p>Выбирай лучшие устройства для учёбы, работы и отдыха.</p>
+    </section>
+ 
+    <div class="container layout">
+ 
+        <main class="content">
+            <section id="categories">
+                <h2>Категории товаров</h2>
+ 
+                <div class="categories">
+                    <div class="category">💻 Ноутбуки</div>
+                    <div class="category">📱 Смартфоны</div>
+                    <div class="category">🎧 Наушники</div>
+                    <div class="category">⌨️ Аксессуары</div>
+                </div>
+            </section>
+ 
+            <section id="products">
+                <h2>Популярные товары</h2>
+ 
+                <div class="cards">
+                    <article class="card">
+                        <div class="product-icon">💻</div>
+                        <h3>Ноутбук Pro</h3>
+                        <p>Мощный ноутбук для работы и учёбы.</p>
+                        <strong>65 000 сом</strong>
+                    </article>
+ 
+                    <article class="card">
+                        <div class="product-icon">📱</div>
+                        <h3>Smartphone X</h3>
+                        <p>Современный смартфон с ярким экраном.</p>
+                        <strong>35 000 сом</strong>
+                    </article>
+ 
+                    <article class="card">
+                        <div class="product-icon">🎧</div>
+                        <h3>Sound Max</h3>
+                        <p>Наушники с качественным звуком.</p>
+                        <strong>4 500 сом</strong>
+                    </article>
+ 
+                    <article class="card">
+                        <div class="product-icon">⌨️</div>
+                        <h3>Keyboard RGB</h3>
+                        <p>Удобная клавиатура для игр и работы.</p>
+                        <strong>3 000 сом</strong>
+                    </article>
+                </div>
+            </section>
+        </main>
+ 
+        <aside class="sidebar">
+            <section class="sidebar__block">
+                <h2>Быстрые ссылки</h2>
+                <ul>
+                    <li><a href="#products">Популярные товары</a></li>
+                    <li><a href="#categories">Все категории</a></li>
+                    <li><a href="#contacts">Доставка и оплата</a></li>
+                    <li><a href="#contacts">Гарантия</a></li>
+                </ul>
+            </section>
+ 
+            <section class="sidebar__block">
+                <h2>Акции</h2>
+                <p>Скидка 10% на наушники до конца месяца. Бесплатная доставка от 30 000 сом.</p>
+            </section>
+ 
+            <section class="sidebar__block">
+                <h2>Режим работы</h2>
+                <p>Ежедневно с 9:00 до 20:00. Поддержка отвечает в течение часа.</p>
+            </section>
+        </aside>
+ 
+    </div>
+ 
+    <footer id="contacts">
+        <p>© 2026 TechStore. Магазин современной техники.</p>
+    </footer>
+ 
+</body>
+</html>

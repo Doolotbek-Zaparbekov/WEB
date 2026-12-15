@@ -1,0 +1,1033 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f3f6fb;
+    color: #202b3c;
+    line-height: 1.5;
+}
+
+img {
+    display: block;
+    max-width: 100%;
+    height: auto;
+}
+
+.container {
+    width: min(100% - 2rem, 75rem);
+    margin-inline: auto;
+}
+
+.header {
+    background: #172554;
+    color: white;
+}
+
+.header__inner {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 1rem;
+    padding-block: 1rem;
+}
+
+.logo {
+    margin-right: auto;
+    font-size: 1.625rem;
+    font-weight: bold;
+}
+
+.login {
+    background: #5b38f8;
+    color: white;
+    border: none;
+    padding: .7rem 1.4rem;
+    border-radius: .5rem;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.menu-toggle {
+    position: absolute;
+    opacity: 0;
+    width: 0;
+    height: 0;
+}
+
+.burger {
+    display: block;
+    cursor: pointer;
+    font-size: 1.75rem;
+    line-height: 1;
+    padding: .25rem .5rem;
+}
+
+.menu-toggle:focus-visible + .burger {
+    outline: .125rem solid white;
+}
+
+.menu {
+    display: none;
+    width: 100%;
+    flex-direction: column;
+    gap: .75rem;
+}
+
+.menu a {
+    color: white;
+    text-decoration: none;
+    font-size: 1rem;
+}
+
+.menu a:hover {
+    color: #93c5fd;
+}
+
+.menu-toggle:checked ~ .menu {
+    display: flex;
+}
+
+.hero {
+    text-align: center;
+    padding: 3rem 1rem;
+    background: linear-gradient(135deg, #dbeafe, #e0e7ff);
+}
+
+.hero h1 {
+    font-size: clamp(1.75rem, 6vw, 2.5rem);
+    margin-bottom: .75rem;
+}
+
+.hero p {
+    font-size: 1.0625rem;
+    color: #475569;
+}
+
+.layout {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+    padding-block: 1.5rem;
+}
+
+.content section + section {
+    margin-top: 2rem;
+}
+
+h2 {
+    margin-bottom: 1rem;
+    font-size: 1.5rem;
+}
+
+.categories {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1rem;
+}
+
+.category {
+    text-align: center;
+    padding: 1.25rem .75rem;
+    background: white;
+    border-radius: .75rem;
+    box-shadow: 0 .1875rem .75rem #00000010;
+    font-weight: bold;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1rem;
+}
+
+.card {
+    padding: 1.5rem;
+    background: white;
+    border-radius: .875rem;
+    box-shadow: 0 .25rem 1rem #00000012;
+    transition: transform .2s;
+}
+
+.card:hover {
+    transform: translateY(-.3125rem);
+}
+
+.product-icon {
+    font-size: 3rem;
+    line-height: 1.2;
+    margin-bottom: .75rem;
+}
+
+.card h3 {
+    margin-bottom: .75rem;
+}
+
+.card p {
+    color: #64748b;
+    margin-bottom: 1rem;
+}
+
+.card strong {
+    color: #2563eb;
+    font-size: 1.125rem;
+}
+
+.sidebar {
+    display: grid;
+    align-content: start;
+    gap: 1rem;
+}
+
+.sidebar__block {
+    background: white;
+    border-radius: .75rem;
+    box-shadow: 0 .1875rem .75rem #00000010;
+    padding: 1.25rem;
+}
+
+.sidebar__block h2 {
+    font-size: 1.125rem;
+    margin-bottom: .75rem;
+}
+
+.sidebar__block ul {
+    padding-left: 1.25rem;
+}
+
+.sidebar__block li + li {
+    margin-top: .375rem;
+}
+
+.sidebar__block a {
+    color: #2563eb;
+}
+
+footer {
+    background: #172554;
+    color: white;
+    text-align: center;
+    padding: 1.5rem 1rem;
+}
+
+@media (min-width: 48rem) {
+    .burger {
+        display: none;
+    }
+
+    .menu {
+        display: flex;
+        order: 1;
+        width: auto;
+        flex-direction: row;
+        gap: 1.5rem;
+    }
+
+    .login {
+        order: 2;
+    }
+
+    .layout {
+        grid-template-columns: minmax(0, 3fr) minmax(12rem, 1fr);
+        gap: 2rem;
+    }
+
+    .categories {
+        grid-template-columns: repeat(4, 1fr);
+    }
+
+    .cards {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (min-width: 64rem) {
+    .cards {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+.profile::after {
+    content: "";
+    display: block;
+    clear: both;
+}
+
+.profile__photo {
+    float: right;
+    width: 8rem;
+    margin: 0 0 .75rem 1rem;
+    border-radius: .5rem;
+}
+
+@media (min-width: 48rem) {
+    .profile__photo {
+        width: 10rem;
+    }
+}
+
+/* ==================== Лаба 8 ==================== */
+.hero__name {
+    font-size: 1.25rem;
+    font-weight: bold;
+    color: #172554;
+    margin-bottom: .25rem;
+}
+
+.hero__position {
+    margin-bottom: .75rem;
+}
+
+.dev-info p:last-child {
+    margin-bottom: 0;
+}
+
+.stats-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(8rem, 1fr));
+    gap: 1rem;
+}
+
+.stat-card {
+    text-align: center;
+    padding: 1.25rem .75rem;
+    background: white;
+    border-radius: .75rem;
+    box-shadow: 0 .1875rem .75rem #00000010;
+}
+
+.stat-card strong {
+    display: block;
+    font-size: 2rem;
+    color: #2563eb;
+}
+
+.stat-card span {
+    color: #64748b;
+    font-size: .875rem;
+}
+
+.service-card {
+    position: relative;
+    padding: 1.5rem;
+    background: white;
+    border-radius: .875rem;
+    box-shadow: 0 .25rem 1rem #00000012;
+    transition: transform .2s;
+}
+
+.service-card:hover {
+    transform: translateY(-.3125rem);
+}
+
+.service-icon {
+    display: block;
+    font-size: 2rem;
+    line-height: 1.2;
+    color: #5b38f8;
+    margin-bottom: .75rem;
+}
+
+.card-number {
+    position: absolute;
+    top: 1rem;
+    right: 1.25rem;
+    font-size: .875rem;
+    font-weight: bold;
+    color: #94a3b8;
+}
+
+.service-card h3 {
+    margin-bottom: .5rem;
+}
+
+.service-card p {
+    color: #64748b;
+    margin-bottom: 1rem;
+}
+
+.card-arrow {
+    font-size: 1.25rem;
+    font-weight: bold;
+    color: #2563eb;
+}
+
+/* ==================== Лаба 9: бейджи навыков ==================== */
+.skills-count-line strong {
+    color: #2563eb;
+}
+
+.skills-list {
+    display: flex;
+    gap: .6rem;
+    flex-wrap: wrap;
+    margin-top: 1rem;
+}
+
+.skill-badge {
+    border: 1px solid #c7d2fe;
+    background: #eef2ff;
+    color: #4338ca;
+    padding: .5rem .85rem;
+    border-radius: 2rem;
+    font-size: .8rem;
+    font-weight: bold;
+}
+
+/* ==================== Лаба 11 ==================== */
+body {
+    transition: background .2s, color .2s;
+}
+
+/* --- Кнопка темы --- */
+.theme-toggle {
+    width: 2.5rem;
+    height: 2.5rem;
+    background: transparent;
+    color: white;
+    border: .125rem solid #ffffff55;
+    border-radius: .5rem;
+    font-size: 1.25rem;
+    line-height: 1;
+    cursor: pointer;
+}
+
+.theme-toggle:hover {
+    background: #ffffff1f;
+}
+
+.theme-toggle:focus-visible {
+    outline: .125rem solid white;
+    outline-offset: .125rem;
+}
+
+@media (min-width: 48rem) {
+    .theme-toggle {
+        order: 3;
+    }
+}
+
+/* --- FAQ --- */
+.faq-list {
+    display: grid;
+    gap: .75rem;
+}
+
+.faq-item {
+    background: white;
+    border-radius: .75rem;
+    box-shadow: 0 .1875rem .75rem #00000010;
+    overflow: hidden;
+}
+
+.faq-item h3 {
+    font-size: 1rem;
+}
+
+.faq-question {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 1rem;
+    padding: 1rem 1.25rem;
+    background: none;
+    border: none;
+    color: inherit;
+    font: inherit;
+    font-weight: bold;
+    text-align: left;
+    cursor: pointer;
+}
+
+.faq-question:focus-visible {
+    outline: .125rem solid #2563eb;
+    outline-offset: -.125rem;
+}
+
+.faq-icon {
+    font-size: 1.5rem;
+    line-height: 1;
+    color: #2563eb;
+}
+
+.faq-answer {
+    display: none;
+    padding: 0 1.25rem 1rem;
+    color: #64748b;
+}
+
+.faq-item.active .faq-answer {
+    display: block;
+}
+
+/* --- Слайдер отзывов --- */
+.review-card {
+    padding: 1.5rem;
+    background: white;
+    border-radius: .875rem;
+    box-shadow: 0 .25rem 1rem #00000012;
+}
+
+.review-stars {
+    margin-bottom: .75rem;
+    font-size: 1.25rem;
+    letter-spacing: .125rem;
+    color: #f59e0b;
+}
+
+.review-card blockquote {
+    margin-bottom: 1rem;
+    font-size: 1.125rem;
+}
+
+.review-person {
+    display: flex;
+    align-items: center;
+    gap: .75rem;
+}
+
+.review-avatar {
+    display: grid;
+    place-items: center;
+    width: 2.75rem;
+    height: 2.75rem;
+    border-radius: 50%;
+    background: #5b38f8;
+    color: white;
+    font-size: .875rem;
+    font-weight: bold;
+}
+
+.review-person strong {
+    display: block;
+}
+
+.review-role {
+    font-size: .875rem;
+    color: #64748b;
+}
+
+.review-controls {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 1rem;
+    font-weight: bold;
+}
+
+.review-buttons {
+    display: flex;
+    gap: .5rem;
+}
+
+.review-buttons button {
+    width: 2.5rem;
+    height: 2.5rem;
+    background: #5b38f8;
+    color: white;
+    border: none;
+    border-radius: .5rem;
+    font-size: 1.125rem;
+    cursor: pointer;
+}
+
+.review-buttons button:focus-visible {
+    outline: .125rem solid #2563eb;
+    outline-offset: .125rem;
+}
+
+/* --- Тёмная тема --- */
+body.dark {
+    background: #0f172a;
+    color: #e2e8f0;
+}
+
+body.dark .hero {
+    background: linear-gradient(135deg, #1e293b, #312e81);
+}
+
+body.dark .hero p,
+body.dark .hero__position {
+    color: #cbd5e1;
+}
+
+body.dark .hero__name,
+body.dark .hero a {
+    color: #93c5fd;
+}
+
+body.dark .card,
+body.dark .category,
+body.dark .sidebar__block,
+body.dark .stat-card,
+body.dark .service-card,
+body.dark .faq-item,
+body.dark .review-card {
+    background: #1e293b;
+    box-shadow: 0 .25rem 1rem #00000066;
+}
+
+body.dark .card p,
+body.dark .service-card p,
+body.dark .stat-card span,
+body.dark .faq-answer,
+body.dark .review-role {
+    color: #94a3b8;
+}
+
+body.dark .card strong,
+body.dark .stat-card strong,
+body.dark .card-arrow,
+body.dark .faq-icon,
+body.dark .skills-count-line strong {
+    color: #60a5fa;
+}
+
+body.dark .skill-badge {
+    background: #312e81;
+    border-color: #4338ca;
+    color: #c7d2fe;
+}
+
+body.dark select {
+    background: #1e293b;
+    color: #e2e8f0;
+    border-color: #475569;
+}
+
+/* ==================== Лаба 12 ==================== */
+.hidden {
+    display: none !important;
+}
+
+.projects-toolbar {
+    display: grid;
+    gap: 1rem;
+    margin-bottom: 1rem;
+}
+
+/* .category уже используется на главной как плитка; здесь это кнопка-фильтр */
+.project-categories {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .5rem;
+}
+
+.project-categories .category {
+    padding: .5rem 1rem;
+    background: white;
+    color: #4338ca;
+    border: .0625rem solid #c7d2fe;
+    border-radius: 2rem;
+    box-shadow: none;
+    font: inherit;
+    font-size: .875rem;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.project-categories .category.active {
+    background: #5b38f8;
+    border-color: #5b38f8;
+    color: white;
+}
+
+.project-selects {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+}
+
+.project-select {
+    display: grid;
+    gap: .25rem;
+    font-size: .875rem;
+    font-weight: bold;
+}
+
+.project-select select {
+    padding: .5rem .75rem;
+    background: white;
+    color: inherit;
+    border: .0625rem solid #cbd5e1;
+    border-radius: .5rem;
+    font: inherit;
+    font-weight: normal;
+}
+
+.projects-count {
+    margin-bottom: 1rem;
+    color: #64748b;
+}
+
+.projects-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1rem;
+}
+
+.project-card {
+    display: flex;
+    flex-direction: column;
+    background: white;
+    border-radius: .875rem;
+    box-shadow: 0 .25rem 1rem #00000012;
+    overflow: hidden;
+    transition: transform .2s;
+}
+
+.project-card:hover {
+    transform: translateY(-.3125rem);
+}
+
+.project-card__image {
+    width: 100%;
+    aspect-ratio: 3 / 2;
+    object-fit: cover;
+}
+
+.project-card__body {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    gap: .75rem;
+    padding: 1.25rem;
+}
+
+.project-card__description {
+    color: #64748b;
+}
+
+.project-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .4rem;
+}
+
+.project-tag {
+    padding: .25rem .65rem;
+    background: #eef2ff;
+    color: #4338ca;
+    border-radius: 2rem;
+    font-size: .75rem;
+    font-weight: bold;
+}
+
+.project-card__meta {
+    display: flex;
+    justify-content: space-between;
+    margin-top: auto;
+    font-size: .875rem;
+    color: #64748b;
+}
+
+.project-card__rating {
+    color: #f59e0b;
+    letter-spacing: .0625rem;
+}
+
+.empty-state {
+    padding: 2rem 1rem;
+    text-align: center;
+    background: white;
+    color: #64748b;
+    border: .125rem dashed #cbd5e1;
+    border-radius: .875rem;
+}
+
+.show-more {
+    display: block;
+    margin: 1.5rem auto 0;
+    padding: .7rem 1.6rem;
+    background: #5b38f8;
+    color: white;
+    border: none;
+    border-radius: .5rem;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+@media (min-width: 40rem) {
+    .projects-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (min-width: 64rem) {
+    .projects-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+/* --- Тёмная тема для проектов --- */
+body.dark .project-card,
+body.dark .empty-state {
+    background: #1e293b;
+    box-shadow: 0 .25rem 1rem #00000066;
+}
+
+body.dark .empty-state {
+    border-color: #475569;
+}
+
+body.dark .project-card__description,
+body.dark .project-card__meta,
+body.dark .projects-count,
+body.dark .empty-state {
+    color: #94a3b8;
+}
+
+body.dark .project-tag {
+    background: #312e81;
+    color: #c7d2fe;
+}
+
+body.dark .project-categories .category {
+    background: #1e293b;
+    border-color: #4338ca;
+    color: #c7d2fe;
+}
+
+body.dark .project-categories .category.active {
+    background: #5b38f8;
+    border-color: #5b38f8;
+    color: white;
+}
+
+
+/* ==================== Лаба 13 ==================== */
+/* --- Поиск --- */
+.project-search {
+    display: grid;
+    gap: .25rem;
+    font-size: .875rem;
+    font-weight: bold;
+}
+
+.project-search__row {
+    display: flex;
+    gap: .5rem;
+}
+
+.project-search input,
+.contact-form input[type="text"],
+.contact-form input[type="email"],
+.contact-form input[type="tel"],
+.contact-form select,
+.contact-form textarea {
+    width: 100%;
+    padding: .6rem .75rem;
+    background: white;
+    color: inherit;
+    border: .0625rem solid #cbd5e1;
+    border-radius: .5rem;
+    font: inherit;
+    font-weight: normal;
+}
+
+.project-search input {
+    flex: 1;
+    min-width: 0;
+}
+
+.search-clear {
+    padding: .5rem 1rem;
+    background: #5b38f8;
+    color: white;
+    border: none;
+    border-radius: .5rem;
+    font: inherit;
+    font-size: .875rem;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+/* --- Кнопка «Заказать» в карточке услуги --- */
+.order-btn {
+    margin-right: 2.5rem;
+    padding: .5rem 1.1rem;
+    background: #5b38f8;
+    color: white;
+    border: none;
+    border-radius: .5rem;
+    font: inherit;
+    font-size: .875rem;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.order-btn:hover {
+    background: #4a2ce0;
+}
+
+.search-clear:focus-visible,
+.order-btn:focus-visible,
+.form-submit:focus-visible,
+.project-search input:focus-visible,
+.contact-form input:focus-visible,
+.contact-form select:focus-visible,
+.contact-form textarea:focus-visible {
+    outline: .125rem solid #2563eb;
+    outline-offset: .125rem;
+}
+
+/* --- Форма --- */
+.contact-form {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1rem;
+    padding: 1.5rem;
+    background: white;
+    border-radius: .875rem;
+    box-shadow: 0 .25rem 1rem #00000012;
+}
+
+.form-field {
+    display: grid;
+    align-content: start;
+    gap: .35rem;
+    min-width: 0;
+}
+
+.form-field > label {
+    font-size: .875rem;
+    font-weight: bold;
+}
+
+.contact-form textarea {
+    resize: vertical;
+}
+
+.form-field__row {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 1rem;
+}
+
+.form-counter {
+    margin-left: auto;
+    color: #64748b;
+    white-space: nowrap;
+}
+
+.form-check {
+    display: flex;
+    align-items: flex-start;
+    gap: .6rem;
+    font-size: .9375rem;
+    cursor: pointer;
+}
+
+.form-check input {
+    flex: none;
+    width: 1.125rem;
+    height: 1.125rem;
+    margin-top: .2rem;
+}
+
+.form-submit {
+    justify-self: start;
+    padding: .7rem 1.6rem;
+    background: #5b38f8;
+    color: white;
+    border: none;
+    border-radius: .5rem;
+    font: inherit;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+/* Ошибка и успех: рамка + текст (с иконкой), чтобы не полагаться только на цвет */
+.form-error {
+    min-height: 1.1em;
+    color: #b91c1c;
+    font-size: .8125rem;
+    font-weight: bold;
+}
+
+.form-error:not(:empty)::before {
+    content: "⚠ ";
+}
+
+.contact-form input.invalid,
+.contact-form select.invalid,
+.contact-form textarea.invalid {
+    border: .125rem solid #dc2626;
+    background: #fef2f2;
+}
+
+.contact-form input.valid,
+.contact-form select.valid,
+.contact-form textarea.valid {
+    border: .125rem solid #16a34a;
+}
+
+.form-check input.invalid {
+    outline: .125rem solid #dc2626;
+}
+
+.form-status {
+    margin-top: .75rem;
+    color: #15803d;
+    font-weight: bold;
+}
+
+.form-status:not(:empty)::before {
+    content: "✓ ";
+}
+
+@media (min-width: 48rem) {
+    .contact-form {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .form-field--wide {
+        grid-column: 1 / -1;
+    }
+}
+
+/* --- Тёмная тема --- */
+body.dark .contact-form {
+    background: #1e293b;
+    box-shadow: 0 .25rem 1rem #00000066;
+}
+
+body.dark .project-search input,
+body.dark .contact-form input[type="text"],
+body.dark .contact-form input[type="email"],
+body.dark .contact-form input[type="tel"],
+body.dark .contact-form select,
+body.dark .contact-form textarea {
+    background: #0f172a;
+    color: #e2e8f0;
+    border-color: #475569;
+}
+
+body.dark .contact-form input.invalid,
+body.dark .contact-form select.invalid,
+body.dark .contact-form textarea.invalid {
+    background: #3b1218;
+    border-color: #f87171;
+}
+
+body.dark .contact-form input.valid,
+body.dark .contact-form select.valid,
+body.dark .contact-form textarea.valid {
+    border-color: #4ade80;
+}
+
+body.dark .form-error {
+    color: #fca5a5;
+}
+
+body.dark .form-status {
+    color: #86efac;
+}
+
+body.dark .form-counter {
+    color: #94a3b8;
+}

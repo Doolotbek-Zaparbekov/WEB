@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Обо мне — TechStore</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="header">
+        <div class="container header__inner">
+            <div class="logo">TechStore</div>
+
+            <button class="login">Войти</button>
+
+            <button class="theme-toggle" type="button" aria-label="Включить тёмную тему" aria-pressed="false">☾</button>
+
+            <input id="menu-toggle" class="menu-toggle" type="checkbox">
+            <label for="menu-toggle" class="burger" aria-label="Меню">☰</label>
+
+            <nav class="menu">
+                <a href="index.html">Главная</a>
+                <a href="index.html#categories">Категории</a>
+                <a href="index.html#products">Товары</a>
+                <a href="about.html">Обо мне</a>
+                <a href="index.html#contacts">Контакты</a>
+            </nav>
+        </div>
+    </header>
+
+    <section class="hero">
+        <h1 id="profile-title">Обо мне</h1>
+        <p id="developer-name" class="hero__name"></p>
+        <p id="developer-position" class="hero__position"></p>
+        <p><a href="index.html">← Вернуться на главную</a></p>
+    </section>
+
+    <div class="container page">
+        <main class="content">
+
+            <section id="profile">
+              <h2>Профиль</h2>
+              <article class="card profile">
+                <img class="profile__photo" src="photo.jpg" alt="Моё фото">
+                <p>Имя: <strong id="profile-name"></strong></p>
+                <p>Профессия: <strong id="profile-job"></strong></p>
+                <p>Город: <strong id="profile-city"></strong></p>
+                <p>Возраст: <strong id="profile-age"></strong></p>
+                <p>Студент: <strong id="profile-student"></strong></p>
+                <p id="profile-bio"></p>
+              </article>
+            </section>
+            <section id="stats">
+                <h2>Моя статистика</h2>
+                <article class="card">
+                    <p>Завершено проектов: <strong id="stat-done"></strong></p>
+                    <p>Новых проектов: <strong id="stat-new"></strong></p>
+                    <p>Всего проектов (+): <strong id="stat-total"></strong></p>
+                    <p>Осталось до цели (−): <strong id="stat-left"></strong></p>
+                    <p>Часов на все проекты (*): <strong id="stat-hours"></strong></p>
+                    <p>Проектов в месяц, среднее (/): <strong id="stat-avg"></strong></p>
+                    <p>Остаток от деления на 2 (%): <strong id="stat-rest"></strong></p>
+                    <p>Счётчик после =, +=, -=, ++, --: <strong id="stat-counter"></strong></p>
+                    <p>Number("5") + 2: <strong id="stat-num"></strong></p>
+                    <p>String(7) + "1": <strong id="stat-str"></strong></p>
+                </article>
+            </section>
+
+            <section id="text">
+                <h2>Описание профиля</h2>
+                <article class="card">
+                    <p>Длина имени: <strong id="name-length"></strong></p>
+                    <p>Проект: <strong id="project-upper"></strong></p>
+                    <p>Профессия: <strong id="job-lower"></strong></p>
+                    <p id="sentence-concat"></p>
+                    <p id="sentence-template"></p>
+                    <p id="label-demo">Моя профессия</p>
+                </article>
+            </section>
+
+            <section id="level-block">
+                <h2>Мой уровень разработчика</h2>
+                <article class="card result result--level">
+                    <p>Количество проектов: <strong id="level-projects"></strong></p>
+                    <p>Уровень: <strong id="level-name"></strong></p>
+                    <p>Возрастной статус: <strong id="level-age"></strong></p>
+                    <p>Статус Junior: <strong id="level-junior"></strong></p>
+                </article>
+            </section>
+
+            <section id="access-block">
+                <h2>Доступ и стоимость услуг</h2>
+                <article class="card result result--access">
+                    <p>Доступ: <strong id="access-status"></strong></p>
+                    <p>Исходная цена: <strong id="price-base"></strong></p>
+                    <p>Скидка: <strong id="price-percent"></strong></p>
+                    <p>Сумма скидки: <strong id="price-discount"></strong></p>
+                    <p>Итоговая стоимость: <strong id="price-final"></strong></p>
+                </article>
+            </section>
+
+            <section id="category-block">
+                <h2>Выбор категории проекта</h2>
+                <article class="card result result--category">
+                    <p>
+                        <label for="projectType">Категория:</label>
+                        <select id="projectType">
+                            <option value="web">web</option>
+                            <option value="mobile">mobile</option>
+                            <option value="game" selected>game</option>
+                            <option value="design">design</option>
+                            <option value="other">other</option>
+                        </select>
+                    </p>
+                    <p>Название: <strong id="category-name"></strong></p>
+                    <p>Описание: <strong id="category-description"></strong></p>
+                    <p>Пример: <strong id="category-example"></strong></p>
+                </article>
+            </section>
+
+            <section id="summary-block">
+                <h2>Итоговая карточка разработчика</h2>
+                <article class="card result result--summary">
+                    <p>Имя: <strong id="sum-name"></strong></p>
+                    <p>Возраст: <strong id="sum-age"></strong></p>
+                    <p>Проектов: <strong id="sum-projects"></strong></p>
+                    <p>Уровень: <strong id="sum-level"></strong></p>
+                    <p>Опыт: <strong id="sum-experience"></strong></p>
+                    <p>Junior: <strong id="sum-junior"></strong></p>
+                    <p>Категория: <strong id="sum-category"></strong></p>
+                    <p>Описание: <strong id="sum-description"></strong></p>
+                    <p>Пример: <strong id="sum-example"></strong></p>
+                    <p>Доступ: <strong id="sum-access"></strong></p>
+                    <p>Исходная цена: <strong id="sum-price"></strong></p>
+                    <p>Скидка: <strong id="sum-discount"></strong></p>
+                    <p>Итоговая стоимость: <strong id="sum-final"></strong></p>
+                    <p>Статус проекта: <strong id="sum-status"></strong></p>
+                </article>
+            </section>
+
+            <!-- ===== Лаба 8: объект developer ===== -->
+            <section id="about-dev">
+                <h2>Контакты и статус</h2>
+                <article class="card dev-info">
+                    <p id="developer-city"></p>
+                    <p id="developer-email"></p>
+                    <p id="developer-availability"></p>
+                </article>
+            </section>
+
+            <!-- ===== Лаба 9: массивы ===== -->
+            <section id="skills-block">
+                <h2>Мои навыки</h2>
+                <article class="card">
+                    <p class="skills-count-line">Навыков: <strong id="skills-count"></strong></p>
+                    <div id="skills-list" class="skills-list"></div>
+                </article>
+            </section>
+
+            <section id="statistics">
+                <h2>Мой путь в цифрах</h2>
+                <div class="stats-grid">
+                    <div class="stat-card"><strong id="stat-projects">—</strong><span>Проектов</span></div>
+                    <div class="stat-card"><strong id="stat-experience">—</strong><span>Месяцев обучения</span></div>
+                    <div class="stat-card"><strong id="stat-skills">—</strong><span>Навыков</span></div>
+                </div>
+            </section>
+
+            <section id="services">
+                <h2>Что я могу создать</h2>
+                <div class="cards" id="services-list"></div>
+            </section>
+
+            <!-- ===== Лаба 12: портфолио (карточки создаёт JS) ===== -->
+            <section id="projects">
+                <h2>Мои проекты</h2>
+
+                <div class="projects-toolbar">
+                    <div class="project-search">
+                        <label for="project-search">Поиск по проектам</label>
+                        <div class="project-search__row">
+                            <input type="search" id="project-search" placeholder="Название, описание или технология" autocomplete="off">
+                            <button type="button" id="search-clear" class="search-clear">Очистить</button>
+                        </div>
+                    </div>
+
+                    <div class="project-categories" role="group" aria-label="Категории проектов">
+                        <button type="button" class="category active" data-category="all">Все</button>
+                        <button type="button" class="category" data-category="landing">Лендинги</button>
+                        <button type="button" class="category" data-category="shop">Магазины</button>
+                        <button type="button" class="category" data-category="app">Приложения</button>
+                    </div>
+
+                    <div class="project-selects">
+                        <div class="project-select">
+                            <label for="tech">Технология</label>
+                            <select id="tech">
+                                <option value="all">Все технологии</option>
+                                <option value="HTML">HTML</option>
+                                <option value="CSS">CSS</option>
+                                <option value="JavaScript">JavaScript</option>
+                                <option value="React">React</option>
+                            </select>
+                        </div>
+                        <div class="project-select">
+                            <label for="sort">Сортировка</label>
+                            <select id="sort">
+                                <option value="default">По умолчанию</option>
+                                <option value="title-asc">Название A–Z</option>
+                                <option value="title-desc">Название Z–A</option>
+                                <option value="rating">Рейтинг (высокий)</option>
+                                <option value="year">Год (новые)</option>
+                            </select>
+                        </div>
+                    </div>
+                </div>
+
+                <p id="count" class="projects-count" aria-live="polite"></p>
+                <div id="projects-list" class="projects-grid"></div>
+                <p id="empty-state" class="empty-state hidden">Проектов с такими параметрами не найдено. Измените запрос, категорию или технологию.</p>
+                <button type="button" id="show-more" class="show-more">Показать ещё</button>
+            </section>
+
+            <!-- ===== Лаба 13: форма обратной связи ===== -->
+            <section id="contact">
+                <h2>Заказать проект</h2>
+                <form id="contact-form" class="contact-form" novalidate>
+                    <div class="form-field">
+                        <label for="name">Имя</label>
+                        <input id="name" name="name" type="text" autocomplete="name" required aria-describedby="name-error">
+                        <small id="name-error" class="form-error" aria-live="polite"></small>
+                    </div>
+
+                    <div class="form-field">
+                        <label for="email">Email</label>
+                        <input id="email" name="email" type="email" autocomplete="email" required aria-describedby="email-error">
+                        <small id="email-error" class="form-error" aria-live="polite"></small>
+                    </div>
+
+                    <div class="form-field">
+                        <label for="phone">Телефон</label>
+                        <input id="phone" name="phone" type="tel" autocomplete="tel" placeholder="+996 (700) 123-456" required aria-describedby="phone-error">
+                        <small id="phone-error" class="form-error" aria-live="polite"></small>
+                    </div>
+
+                    <div class="form-field">
+                        <label for="service">Услуга</label>
+                        <select id="service" name="service" required aria-describedby="service-error">
+                            <option value="">Выберите услугу</option>
+                            <option value="landing">Лендинги</option>
+                            <option value="layout">Адаптивная вёрстка</option>
+                            <option value="interactive">Интерактивные элементы</option>
+                            <option value="webapp">Веб-приложения</option>
+                        </select>
+                        <small id="service-error" class="form-error" aria-live="polite"></small>
+                    </div>
+
+                    <div class="form-field form-field--wide">
+                        <label for="message">Сообщение</label>
+                        <textarea id="message" name="message" rows="5" maxlength="500" required aria-describedby="message-error message-counter"></textarea>
+                        <div class="form-field__row">
+                            <small id="message-error" class="form-error" aria-live="polite"></small>
+                            <small id="message-counter" class="form-counter">0 / 500</small>
+                        </div>
+                    </div>
+
+                    <div class="form-field form-field--wide">
+                        <label class="form-check" for="agreement">
+                            <input id="agreement" name="agreement" type="checkbox" required aria-describedby="agreement-error">
+                            <span>Согласен на обработку данных (учебная форма, данные никуда не отправляются)</span>
+                        </label>
+                        <small id="agreement-error" class="form-error" aria-live="polite"></small>
+                    </div>
+
+                    <div class="form-field form-field--wide">
+                        <button type="submit" class="form-submit">Отправить</button>
+                        <p id="form-status" class="form-status" role="status" aria-live="polite"></p>
+                    </div>
+                </form>
+            </section>
+
+            <!-- ===== Лаба 11: FAQ ===== -->
+            <section id="faq">
+                <h2>Частые вопросы</h2>
+                <div class="faq-list">
+                    <div class="faq-item">
+                        <h3>
+                            <button class="faq-question" type="button" aria-expanded="false" aria-controls="faq-answer-1">
+                                <span>Как развивается этот сайт?</span><span class="faq-icon" aria-hidden="true">+</span>
+                            </button>
+                        </h3>
+                        <div class="faq-answer" id="faq-answer-1"><p>На каждой лекции мы добавляем новую функциональность к одному проекту.</p></div>
+                    </div>
+                    <div class="faq-item">
+                        <h3>
+                            <button class="faq-question" type="button" aria-expanded="false" aria-controls="faq-answer-2">
+                                <span>Нужно ли знать JavaScript заранее?</span><span class="faq-icon" aria-hidden="true">+</span>
+                            </button>
+                        </h3>
+                        <div class="faq-answer" id="faq-answer-2"><p>Нет. Начинаем с основ и постепенно переходим к интерактивности.</p></div>
+                    </div>
+                    <div class="faq-item">
+                        <h3>
+                            <button class="faq-question" type="button" aria-expanded="false" aria-controls="faq-answer-3">
+                                <span>Можно ли посмотреть проекты?</span><span class="faq-icon" aria-hidden="true">+</span>
+                            </button>
+                        </h3>
+                        <div class="faq-answer" id="faq-answer-3"><p>Да, примеры находятся в разделе «Мои проекты».</p></div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- ===== Лаба 11: слайдер отзывов ===== -->
+            <section id="reviews">
+                <h2>Что говорят обо мне</h2>
+                <div class="review-card" id="review-card">
+                    <div class="review-stars" id="review-stars" aria-label="Оценка"></div>
+                    <blockquote id="review-text"></blockquote>
+                    <div class="review-person">
+                        <span class="review-avatar" id="review-avatar" aria-hidden="true"></span>
+                        <div>
+                            <strong id="review-author"></strong>
+                            <span class="review-role" id="review-role">Учебный отзыв (вымышленный)</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="review-controls">
+                    <span id="review-counter" aria-live="polite">01 / 03</span>
+                    <div class="review-buttons">
+                        <button type="button" class="slider-prev" id="prev-review" aria-label="Предыдущий отзыв">←</button>
+                        <button type="button" class="slider-next" id="next-review" aria-label="Следующий отзыв">→</button>
+                    </div>
+                </div>
+            </section>
+
+        </main>
+    </div>
+
+    <footer id="contacts">
+        <p>© 2026 TechStore. Магазин современной техники.</p>
+    </footer>
+
+    <script src="about.js" defer></script>
+</body>
+</html>
